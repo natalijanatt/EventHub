@@ -1,0 +1,63 @@
+# ================================
+# .NET / Visual Studio
+# ================================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# ================================
+# OS / Editor files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Logs
+# ================================
+*.log
+
+# ================================
+# Environment & Secrets
+# ================================
+.env
+.env.*
+appsettings.Development.json
+appsettings.Production.json
+
+# ================================
+# Database files (SQLite)
+# ================================
+*.db
+*.db-shm
+*.db-wal
+
+# ================================
+# Entity Framework
+# ================================
+Migrations/
+
+# ================================
+# Test artifacts
+# ================================
+TestResults/
+coverage/
+*.trx
+
+# ================================
+# Node / Playwright (if installed locally)
+# ================================
+node_modules/
+playwright-report/
+blob-report/
+
+# ================================
+# Publish output
+# ================================
+publish/
